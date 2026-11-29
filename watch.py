@@ -39,9 +39,9 @@ COURTS = {
 
 # Target hours by weekday (0=Mon ... 4=Fri, 5=Sat, 6=Sun)
 SCHEDULE_WINDOWS = {
-    4: ("17:00", "21:30"),  # Friday 5pm - 10pm
-    5: ("08:00", "21:30"),  # Saturday 8am - 10pm
-    6: ("08:00", "21:30"),  # Sunday 8am - 10pm
+    4: ("17:00", "21:00"),  # Friday 5pm - 10pm
+    5: ("08:00", "21:00"),  # Saturday 8am - 10pm
+    6: ("08:00", "21:00"),  # Sunday 8am - 10pm
 }
 
 
