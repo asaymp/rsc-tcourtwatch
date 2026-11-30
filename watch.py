@@ -198,7 +198,7 @@ def run_check():
     if new_courts:
         message = "\n".join(new_courts)
         requests.post(
-            f"https://ntfy.sh{NTFY_TOPIC}",
+            f"https://ntfy.sh/{NTFY_TOPIC}",
             data=message.encode("utf-8"),
             headers={
                 "Title": f"RSC Tennis Open ({len(new_courts)} slot{'s' if len(new_courts) > 1 else ''})",
