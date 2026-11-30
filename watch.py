@@ -35,6 +35,7 @@ COURTS = {
 }
 
 SCHEDULE_WINDOWS = {
+    2: ("17:00", "21:30"),  # Wednesday 5pm - 10pm --temp add for testing
     4: ("17:00", "21:30"),  # Friday 5pm - 10pm
     5: ("08:00", "21:30"),  # Saturday 8am - 10pm
     6: ("08:00", "21:30"),  # Sunday 8am - 10pm
